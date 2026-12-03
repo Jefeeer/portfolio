@@ -9,9 +9,8 @@ import { openCommandMenu } from "./CommandMenu";
 export default function MobileBar() {
   return (
     <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-line bg-canvas/80 px-4 py-3 backdrop-blur-md lg:hidden">
-      <a href="#top" className="flex items-center gap-2.5">
+      <a href="#top" aria-label={`${site.short} — back to top`} className="flex items-center">
         <Monogram size={30} />
-        <span className="text-[14px] font-medium tracking-tight">{site.short}</span>
       </a>
       <div className="flex items-center gap-2">
         <button

@@ -33,14 +33,24 @@ function useActiveSection() {
   return active;
 }
 
+/** MJ mark: one stroke — an M whose last leg drops into a J; the green dot is the j's tittle. */
 export function Monogram({ size = 36 }: { size?: number }) {
   return (
     <span
       aria-hidden
-      className="grid shrink-0 place-items-center rounded-[10px] bg-ink font-semibold tracking-tight text-canvas"
-      style={{ width: size, height: size, fontSize: size * 0.4 }}
+      className="grid shrink-0 place-items-center rounded-[10px] bg-ink text-canvas"
+      style={{ width: size, height: size }}
     >
-      mj
+      <svg viewBox="0 0 32 32" width={size} height={size} fill="none">
+        <path
+          d="M9.5 23V11.5L16 18.5L22.5 11.5V20.5a3.5 3.5 0 0 1-3.5 3.5"
+          stroke="currentColor"
+          strokeWidth={2.6}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <circle cx="22.5" cy="7.3" r="1.7" className="fill-signal" />
+      </svg>
     </span>
   );
 }

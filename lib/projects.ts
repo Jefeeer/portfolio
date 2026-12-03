@@ -28,6 +28,30 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "rmf",
+    name: "RMF Aircon Services",
+    kind: "Booking site + ServiceDesk",
+    year: "2026",
+    summary:
+      "Spec build for an aircon service company in Cavite: a mobile-first booking site, a clickable ServiceDesk for bookings, jobs, quotes, stock, warranties and contracts, and an Android technician app with guided visits, photos, signatures and QR unit history.",
+    tags: ["Next.js 16", "Tailwind v4", "Expo", "React Native", "Vitest"],
+    url: "https://rmf-services.vercel.app",
+    shot: "/projects/rmf.jpg",
+    featured: true,
+  },
+  {
+    slug: "marrywise",
+    name: "Marrywise",
+    kind: "Wedding planning SaaS",
+    year: "2026",
+    summary:
+      "All-in-one wedding planner for Filipino couples — dated checklist, budget, guest list with RSVP, digital invitations, seating plans, vendors, and an offline-ready day-of mode with a live check-in kiosk.",
+    tags: ["Next.js 16", "Supabase", "Realtime", "PayMongo", "PWA"],
+    url: "https://marry-wise.vercel.app",
+    shot: "/projects/marrywise.jpg",
+    featured: true,
+  },
+  {
     slug: "kabisado",
     name: "Kabisado",
     kind: "AI study companion",
@@ -37,7 +61,6 @@ export const projects: Project[] = [
     tags: ["AI", "Document parsing", "Exam generation"],
     url: "https://kabisado-sigma.vercel.app",
     shot: "/projects/kabisado.jpg",
-    featured: true,
   },
   {
     slug: "axel",
@@ -49,7 +72,6 @@ export const projects: Project[] = [
     tags: ["Mobile app", "Landing site", "Bilingual"],
     url: "https://www.axelapp.online",
     shot: "/projects/axel.jpg",
-    featured: true,
   },
   {
     slug: "cargoflow",
@@ -62,7 +84,6 @@ export const projects: Project[] = [
     url: "https://cargoflowgroup.vercel.app",
     shot: "/projects/cargoflow.jpg",
     repo: "cargoflow",
-    featured: true,
   },
   {
     slug: "realstate",
@@ -75,7 +96,6 @@ export const projects: Project[] = [
     url: "https://realstate-tawny.vercel.app",
     shot: "/projects/realstate.jpg",
     repo: "realstate",
-    featured: true,
   },
   {
     slug: "aurevixa",
@@ -88,7 +108,6 @@ export const projects: Project[] = [
     url: "https://aurevixa.vercel.app",
     shot: "/projects/aurevixa.jpg",
     repo: "Aurevixa",
-    featured: true,
   },
   {
     slug: "hostles",
@@ -101,7 +120,6 @@ export const projects: Project[] = [
     url: "https://hostles.vercel.app",
     shot: "/projects/hostles.jpg",
     repo: "hostles",
-    featured: true,
   },
   {
     slug: "queens-banquet",
@@ -141,4 +159,6 @@ export const repoNotes: Record<string, string> = {
   sanaya: "Event-management platform — site, partner portal, ops",
   portfolio: "This site",
   queensbanquets: "Wedding & events platform",
+  tinatangi: "Garden cafe one-page site",
+  "cafe-estelita": "Casa Estelita garden cafe site",
 };

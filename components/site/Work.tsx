@@ -203,9 +203,9 @@ export default function Work() {
         link={{ href: site.github, label: "All code" }}
       />
 
-      <div className="grid gap-x-6 gap-y-14 sm:grid-cols-2 xl:grid-cols-3 xl:gap-x-8">
+      <div className="grid gap-x-6 gap-y-14 sm:grid-cols-2 xl:gap-x-8">
         {featured.map((p, i) => (
-          <FadeIn key={p.slug} y={18} delay={i === 0 ? 0 : (i % 2) * 0.08} className={i === 0 ? "sm:col-span-2 xl:col-span-3" : ""}>
+          <FadeIn key={p.slug} y={18} delay={i === 0 ? 0 : (i % 2) * 0.08} className={i === 0 ? "sm:col-span-2" : ""}>
             <FeaturedCard project={p} big={i === 0} />
           </FadeIn>
         ))}
