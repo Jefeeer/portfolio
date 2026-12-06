@@ -13,6 +13,9 @@ export interface Project {
 
 export const GITHUB_USER = "Jefeeer";
 
+/** Public repos left out of the GitHub feed (and their live sites). */
+export const hiddenRepos = new Set(["cheng"]);
+
 export const projects: Project[] = [
   {
     slug: "jac",

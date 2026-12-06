@@ -1,5 +1,5 @@
 import { getRepos } from "@/lib/github";
-import { projects } from "@/lib/projects";
+import { hiddenRepos, projects } from "@/lib/projects";
 import Sidebar from "@/components/site/Sidebar";
 import MobileBar from "@/components/site/MobileBar";
 import CommandMenu from "@/components/site/CommandMenu";
@@ -13,7 +13,7 @@ import Footer from "@/components/site/Footer";
 export const revalidate = 3600;
 
 export default async function Home() {
-  const repos = (await getRepos()).map((r) => ({
+  const repos = (await getRepos()).filter((r) => !hiddenRepos.has(r.name)).map((r) => ({
     ...r,
     // Prefer the live URL I curate (some repo homepages are stale).
     homepage: projects.find((p) => p.repo === r.name)?.url ?? r.homepage,
